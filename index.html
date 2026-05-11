@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayura Shan | Creative Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Mayura <span>Shan</span></a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <p class="hero-greeting">Hi, I'm Mayura Shan</p>
+            <h1 class="hero-title">
+                I'm a <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
+            </h1>
+            <p class="hero-subtitle">
+                Crafting visual stories through art, design, and motion. 
+                I transform ideas into stunning visual experiences.
+            </p>
+            <a href="#portfolio" class="btn btn-primary">
+                View My Work <i class="fas fa-arrow-down"></i>
+            </a>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">The Artist Behind the Canvas</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=700&fit=crop&crop=face" alt="Mayura Shan Portrait">
+                        <div class="image-frame"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">5+</span>
+                        <span class="exp-text">Years of<br>Experience</span>
+                    </div>
+                </div>
+                
+                <div class="about-content reveal-right">
+                    <h3>Passionate about visual storytelling</h3>
+                    <p>
+                        I'm Mayura Shan, a multidisciplinary creative based in the intersection of traditional art and digital innovation. My journey began with a pencil and sketchbook, which evolved into a deep passion for graphic design and cinematic video editing.
+                    </p>
+                    <p>
+                        Whether I'm illustrating free-hand concepts, designing brand identities, or cutting together narrative-driven video content, I bring the same level of dedication and artistic vision to every project. I believe great design isn't just seen — it's felt.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">45+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Awards Won</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-outline">Let's Collaborate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO SECTION ==================== -->
+    <section class="portfolio section" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Selected Works</h2>
+            </div>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+                <button class="filter-btn" data-filter="video">Video Editing</button>
+                <button class="filter-btn" data-filter="drawing">Free-hand Drawing</button>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Graphic Design Items -->
+                <div class="gallery-item" data-category="graphic">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&h=800&fit=crop" alt="Brand Identity Design">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Neon Brand Identity</h4>
+                                <p>Graphic Design</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="graphic">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=600&fit=crop" alt="Poster Design">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Music Festival Poster</h4>
+                                <p>Graphic Design</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Editing Items -->
+                <div class="gallery-item" data-category="video">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=600&h=400&fit=crop" alt="Video Edit">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Cinematic Reel 2024</h4>
+                                <p>Video Editing</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-play"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="video">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=800&fit=crop" alt="Color Grading">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Color Grading Project</h4>
+                                <p>Video Editing</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-play"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Free-hand Drawing Items -->
+                <div class="gallery-item" data-category="drawing">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&h=700&fit=crop" alt="Pencil Sketch">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Portrait Study</h4>
+                                <p>Free-hand Drawing</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="drawing">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=600&h=500&fit=crop" alt="Charcoal Art">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Charcoal Expressions</h4>
+                                <p>Free-hand Drawing</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="graphic">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=500&fit=crop" alt="UI Design">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>App UI Concept</h4>
+                                <p>Graphic Design</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="video">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&h=400&fit=crop" alt="Travel Montage">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Travel Montage</h4>
+                                <p>Video Editing</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-play"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="drawing">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600&h=700&fit=crop" alt="Watercolor">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Abstract Watercolor</h4>
+                                <p>Free-hand Drawing</p>
+                                <a href="#" class="gallery-link"><i class="fas fa-expand"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Do</span>
+                <h2 class="section-title">Services & Skills</h2>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Creating visually compelling brand identities, marketing materials, and digital assets that communicate your message effectively.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95%">
+                            <span class="skill-label">95%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Editing</h3>
+                    <p>Transforming raw footage into polished, cinematic stories with professional color grading, motion graphics, and sound design.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90%">
+                            <span class="skill-label">90%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h3>Traditional Illustration</h3>
+                    <p>Hand-crafted drawings using pencil, charcoal, and ink. Bringing raw, organic artistry to portraits and conceptual pieces.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="92%">
+                            <span class="skill-label">92%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Digital Art</h3>
+                    <p>Combining technology with creativity to produce stunning digital illustrations, concept art, and mixed-media compositions.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88%">
+                            <span class="skill-label">88%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Create Together</h2>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info reveal-left">
+                    <h3>Have a project in mind?</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Drop me a message and let's make something amazing.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <p>hello@mayurashan.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>Available Worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form reveal-right" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Mayura Shan. All rights reserved. Crafted with <i class="fas fa-heart"></i> and creativity.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
